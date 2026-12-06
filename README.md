@@ -91,4 +91,4 @@ The app can show the state of **its own** Windows-key lock. The keyboard's Fn ke
 
 ## License
 
-No license has been selected yet. Until one is added, standard copyright applies; please do not assume the code is licensed for reuse or redistribution.
+This project is licensed under the MIT License; see [`LICENSE`](LICENSE).
