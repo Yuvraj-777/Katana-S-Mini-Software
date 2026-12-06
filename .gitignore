@@ -1,0 +1,11 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Per-user app state
+katana_settings.json
+
+# USB capture and local diagnostic artifacts
+*.pcap
+*.pcapng
+*.log
