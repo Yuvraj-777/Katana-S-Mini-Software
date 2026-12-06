@@ -2,7 +2,9 @@
 
 A small Windows desktop app for controlling the lighting on the **EvoFox Katana S Mini** over its wired USB connection. It also provides optional Windows keyboard shortcuts and host-side Windows-key/layout controls in the same scrollable window.
 
-This project is community-made and is not an official EvoFox/Amkette application.
+> **Unofficial fan-made software. This project is not affiliated with or endorsed by EvoFox/Amkette.**
+>
+> **Wired USB mode only. Wireless/Bluetooth/2.4 GHz control is not currently supported.**
 
 ## What it can do
 
@@ -19,7 +21,7 @@ The effect patterns and colors are built into the keyboard firmware. The app sel
 ## Compatibility and connection
 
 - **Keyboard:** EvoFox Katana S Mini, USB VID/PID `1A2C:7F70`.
-- **Connection:** wired USB only. Wireless/Bluetooth/2.4 GHz control is not implemented.
+- **Connection:** wired USB only. Wireless/Bluetooth/2.4 GHz control is not currently supported.
 - **Computer:** Windows 10 or 11.
 - **Runtime:** Python 3.10 or newer with Tkinter. No third-party Python packages are required.
 
